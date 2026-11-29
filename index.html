@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پروژه من </title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libd/font-awsesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="lux-header" dir="rtl">
+        <div class="lux-top">
+            <span>✦ زیبایی و مراقبت روزانه</span>
+            <span>ارسال به سراسر کشور</span>
+        </div>
+
+        <div class="lux-main">
+            <div class="lux-flower lux-flower-right" aria-hidden="true">❀</div>
+            <div class="lux-flower lux-flower-left" aria-hidden="true">❀</div>
+            
+            <div class="lux-actions">
+                <button type="button" id="lux-search-btn"
+                    aria-label="جست‌وجو">⌕</button>
+                <button type="button" id="lux-cart-btn"
+                    aria-label="سبد خرید">🛍</button>
+            </div>
+
+            <a href="#home" class="lux-logo">
+                <span class="lux-ornament">✦ ❀ ✦</span>
+                <strong>Beauty Shop</strong>
+                <small>BEAUTY &amp; CARE</small>
+            </a>
+
+            <button class="lux-menu-btn" id="lux-menu-btn"
+                type="button" aria-label="منو"
+                aria-expanded="false">☰</button>
+        </div>
+        <nav class="lux-nav" id="lux-nav">
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+        <div class="lux-panel" id="lux-search" hidden>
+            <input type="search" id="lux-input"
+                    placeholder="نام محصول را وارد کنید">
+            <button type="button" id="lux-find">جست‌وجو</button>
+        </div>
+        <div class="lux-panel" id="lux-cart" hidden>
+            تعداد محصولات سبد خرید:
+            <span id="lux-count">۰</span>
+        </div>
+    </header>
+    <section class="shop-intro" dir="rtl">
+        <div class="intro-heading">
+            <span></span>
+            <h2>به دنیای زیبایی خوش آمدید</h2>
+            <span></span>
+        </div>
+            <p>
+                مجموعه‌ای از عطرها، لوازم آرایشی و محصولات
+                مراقبت از پوست و مو را در فروشگاه ما ببینید
+                و از میان برندهای مختلف انتخاب کنید.
+            </p>
+        <div class="intro-decoration">♥</div>
+    </section>
+    <main>
+        <div class="main-2">
+            <img src="Screenshot 2026-11-20 183732.png" alt="ارایش">
+        </div>
+        <aside>
+            <h2>جدیدترین محصولات</h2>
+        </aside>
+        <div class="content">
+            <!--سمت راست :اسلاید--->
+            <section class="slider-section">
+                <div class="slider">
+                    <div class="slider-window">
+                        <div class="products">
+                            <div class="product">
+                                <img src="کرم پودر.png" alt="کرم پودر">
+                                <h3>کرم پودر</h3>
+                                <h4>900هزار تومان</h4>
+                            </div>
+                            <div class="product">
+            
+                                <img src="رژ گونه.png" alt="رژگونه">
+                                <h3>رژگونه</h3>
+                                <h4>400هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="رژ لب.png" alt="رژ لب">
+                                <h3>رژ لب</h3>
+                                <h4>300هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="پرایمر.png" alt="پرایمر">
+                                <h3>پرایمر</h3>
+                                <h4>600هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="پودرفیکس.png" alt=" پودرفیکس">
+                                <h3>پودرفیکس</h3>
+                                <h4>800هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="پنکیک.png" alt="پنکیک ">
+                                <h3> پنکیک</h3>
+                                <h4>500هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="ریمل.png" alt="ریمل">
+                                <h3>ریمل</h3>
+                                <h4>500هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="براش.png" alt=" براش">
+                                <h3> براش</h3>
+                                <h4>250هزارتومان</h4>
+                            </div>
+                            <div class="product">
+                                <img src="3 کوتاه.png" alt="محصولات بهداشتی">
+                                <h3>محصولات بهداشتی</h3>
+                                <h4>420هزارتومان</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--سمت چپ :دسته بندی محصولات-->
+            <aside class="categories">
+                <h2>دسته بندی محصولات</h2>
+                <h3>محصولات بهداشتی</h3>
+                <div class="category-item">
+                    <span>کرم مرطوب کننده</span>
+                </div>
+                <div class="category-item">
+                    <span>کرم ابرسان</span>
+                </div>
+                <div class="category-item">
+                    <span>ضدافتاب</span>
+                </div>
+                <div class="category-item">
+                    <span>ژل شست و شو</span>
+                </div>
+
+
+                <h3>محصولات مراقبتی پوست</h3>
+                <div class="category-item">
+                    <span>محصولات پاکسازی</span>
+                </div>
+                <div class="category-item">
+                    <span> سرم پوست</span>
+                </div>
+                <div class="category-item">
+                    <span>انواع ماسک صورت</span>
+                </div>
+                <div class="category-item">
+                    <span>مرطوب کننده پوست</span>
+                </div>
+
+                <h3>عطروادکلن</h3>
+                <div class="category-item">
+                    <span> عطرورساچه</span>
+                </div>
+                <div class="category-item">
+                    <span> عطر شنل</span>
+                </div>
+                <div class="category-item">
+                    <span>یولگاری</span>
+                </div>
+                <div class="category-item">
+                    <span>دولچه گایانا</span>
+                </div>
+
+
+                <h3>محصولات ارایشی</h3>
+                <div class="category-item">
+                    <span>ریمل</span>
+                </div>
+
+                <div class="category-item">
+                    <span>رژ لب</span>
+                </div>
+
+
+                <div class="category-item">
+                    <span> کرم پودر</span>
+                </div>
+
+
+                <div class="category-item">
+                    <span>پرایمر </span>
+                </div>
+            </aside>
+        </div>  
+    </main>
+    <footer>
+        <p> **زیبایی را با ما تجربه کن**|beauty shop</p>
+    </footer>
+        <section class="shop-categories">
+            <h2>دسته بندی محصولات</h2>
+            <div class="shop-category-list">
+                <div class="shop-category-card">
+                    <img src="کوتاه صورت ارایشی.png" alt="ارایش صورت">
+                    <span>ارایش صورت</span>
+                </div>
+                <div class="shop-category-card">
+                    <img src="کوتتاه چشم.png" alt="ارایش چشم">
+                    <span>ارایش چشم</span>
+                </div>
+                <div class="shop-category-card">
+                    <img src="کوتاه صورت.png" alt="مراقب پوست">
+                    <span> مراقبت پوست</span>
+                </div>
+                <div class="shop-category-card">
+                    <img src="کوتاه ماتیک.png" alt="ارایش لب ">
+                    <span>ارایش لب</span>
+                </div>
+                <div class="shop-category-card">
+                    <img src="4تا عطر دراز.jpg" alt=" ادکلن ">
+                    <span> عطروادکلن</span>
+                </div>
+            </div> 
+        </section>
+
+        <div class="img-2">
+            <img src="چیدمان لوکس عطرهای مشهور.png" alt="">
+        </div>
+            <p class="p-atr">
+                <strong>عطروادکلن</strong>
+            </p>
+        <div class="product-wrapper">
+            <div class="product-slider" id="slider">
+                <div class="product-item">
+                    <img src="عطر  بدن.png">
+                    <span> گوتیه کلاسیک
+                        <4٬320٬000>
+                    </span>
+                </div>
+                <div class="product-item">
+                    <img src="عطرصورتی با گل روش.png">
+                    <span> گوچی بلوم<5٬100٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="عطر زیبا.png">
+                    <span>لیبره<5٬520٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="عطر زرد سیاه.png">
+                    <span> جادو<2٬000٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="عطر گود گیرل.png">
+                    <span> گود گرل<3٬200٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="4تا عطر دراز.jpg">
+                    <span> عطرهای مختلف</span>
+                </div>
+                <div class="product-item">
+                    <img src="عطر سیاه.png">
+                    <span> بلک اوپیوم<3٬750٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="صورتی شیشه ای.png">
+                    <span> برایت کریستال<5٬450٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="شیک پاپیونی.png">
+                    <span> ا ویه است بل<7٬420٬000></span>
+                </div>
+                <div class="product-item">
+                    <img src="زرد شیشه ای.png">
+                    <span> شنل نامبر <6٬120٬000></span>
+                </div>
+            </div>
+        </div>
+        <link rel="stylesheet" href="style.css">
+
+        <footer class="beauty-footer" id="contact">
+
+            <!-- موج تزئینی بالا -->
+            <svg class="footer-wave-top" viewBox="0 0 1440 180"
+                preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 0H1440V45C1180 130 980 145 730 100
+                        C470 55 260 15 0 130Z" fill="#f3b9ca"/>
+                <path d="M0 0H1440V12C1150 125 930 120 710 95
+                        C440 40 230 25 0 95Z" fill="#f9dce3"/>
+                <path d="M0 112C230 20 410 32 610 85
+                        S1040 155 1440 35"
+                    fill="none" stroke="#b88658" stroke-width="2"/>
+            </svg>
+
+            <div class="footer-content">
+                <!-- معرفی فروشگاه -->
+                <section class="footer-col brand">
+                    <div class="brand-icon">✿</div>
+                    <h2>زیبایی ماندگار</h2>
+                    <h3>همیشه زیبا باش...</h3>
+                    <div class="ornament">✦</div>
+                    <p>
+                        فروشگاه لوازم آرایشی و بهداشتی<br>
+                        با بهترین کیفیت و قیمت
+                    </p>
+                    <div class="socials">
+                        <a href="#instagram" aria-label="اینستاگرام">IG</a>
+                        <a href="#telegram" aria-label="تلگرام">TG</a>
+                        <a href="#whatsapp" aria-label="واتساپ">WA</a>
+                    </div>
+                </section>
+                <!-- لینک‌ها -->
+                <section class="footer-col">
+                    <h3>لینک‌های سریع</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">صفحه اصلی</a></li>
+                        <li><a href="#about">درباره ما</a></li>
+                        <li><a href="#contact">تماس با ما</a></li>
+                        <li><a href="#faq">سؤالات متداول</a></li>
+                        <li><a href="#rules">شرایط و قوانین</a></li>
+                    </ul>
+                </section>
+
+                <!-- تماس -->
+                <section class="footer-col">
+                    <h3>تماس با ما</h3>
+                    <p>تلفن: شماره فروشگاه</p>
+                    <p>ایمیل: ایمیل فروشگاه</p>
+                    <p>آدرس: آدرس فروشگاه</p>
+                </section>
+
+                <!-- خبرنامه -->
+                <section class="footer-col">
+                    <h3>عضویت در خبرنامه</h3>
+                    <p>برای دریافت جدیدترین تخفیف‌ها و پیشنهادها، ایمیل خود را وارد کنید.</p>
+                    <form id="footer-newsletter" class="footer-form">
+                        <input
+                        type="email"
+                        id="footer-email"
+                        placeholder="ایمیل شما"
+                        aria-label="ایمیل شما"
+                        required
+                        >
+                        <button type="submit">عضویت</button>
+                    </form>
+                    <p id="footer-message" aria-live="polite"></p>
+                </section>
+            </div>
+            <!-- نوار پایین -->
+            <div class="footer-bottom">
+                <span>© تمامی حقوق مادی و معنوی محفوظ است.</span>
+                <span>✦</span>
+                <span>با ما در ارتباط باشید</span>
+            </div>
+        </footer>
+    <script src="script.js"></script>
+</body>
+</html>
