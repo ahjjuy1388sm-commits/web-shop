@@ -1098,3 +1098,62 @@ body {
     font-size: 13px !important;
   }
 }
+
+@media (max-width: 768px) {
+
+  html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* جلوگیری از بیرون زدن بخش‌ها */
+  header, main, footer, aside, section {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* دسته‌بندی زیر محصولات */
+  main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+  }
+
+  aside {
+    position: static;
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  /* پایین صفحه */
+  footer {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  footer .footer-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  footer h3 {
+    font-size: 15px;
+  }
+
+  footer p, footer a {
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+}
